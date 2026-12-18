@@ -1,0 +1,184 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (United States) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#include ""res\\HIDIOWINC.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""     // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\HIDIOWINC.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_HIDIOWINC_DIALOG DIALOGEX 0, 0, 278, 161
+STYLE DS_SETFONT | DS_MODALFRAME | DS_3DLOOK | DS_FIXEDSYS | WS_MINIMIZEBOX | WS_POPUP | WS_VISIBLE | WS_CAPTION
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Delcom USB HID IO Windows MFC CPP Example v1.2"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    LTEXT           "Device Status: Offline.",IDC_STATIC_DEVICE,14,8,245,20
+    LTEXT           "",IDC_STATIC_ERROR,14,28,244,8
+    GROUPBOX        "Inputs",IDC_STATIC,7,40,66,114
+    CHECKBOX        "DIPSW P0.0",IDC_CHECK_DIPSW_P00,14,48,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.1",IDC_CHECK_DIPSW_P01,14,61,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.2",IDC_CHECK_DIPSW_P02,14,74,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.3",IDC_CHECK_DIPSW_P03,14,87,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.4",IDC_CHECK_DIPSW_P04,14,100,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.5",IDC_CHECK_DIPSW_P05,14,113,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.6",IDC_CHECK_DIPSW_P06,14,126,53,10,BS_LEFTTEXT
+    CHECKBOX        "DIPSW P0.7",IDC_CHECK_DIPSW_P07,14,139,53,10,BS_LEFTTEXT
+    GROUPBOX        "Outputs",IDC_STATIC,89,40,66,114
+    CONTROL         "LED P1.&0",IDC_CHECK_LED_P10,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,48,45,10
+    CONTROL         "LED P1.&1",IDC_CHECK_LED_P11,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,61,45,10
+    CONTROL         "LED P1.&2",IDC_CHECK_LED_P12,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,74,45,10
+    CONTROL         "LED P1.&3",IDC_CHECK_LED_P13,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,87,45,10
+    CONTROL         "LED P1.&4",IDC_CHECK_LED_P14,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,100,45,10
+    CONTROL         "LED P1.&5",IDC_CHECK_LED_P15,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,113,45,10
+    CONTROL         "LED P1.&6",IDC_CHECK_LED_P16,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,126,45,10
+    CONTROL         "LED P1.&7",IDC_CHECK_LED_P17,"Button",BS_AUTOCHECKBOX | BS_LEFTTEXT | WS_TABSTOP,101,139,45,10
+    DEFPUSHBUTTON   "Open",ID_BUTTON_OPEN,209,95,50,16
+    PUSHBUTTON      "Quit",IDCANCEL,209,116,50,16
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,2
+ PRODUCTVERSION 1,0,0,2
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904e4"
+        BEGIN
+            VALUE "CompanyName", "Delcom Products"
+            VALUE "FileDescription", "HIDIOWINC"
+            VALUE "FileVersion", "1.0.0.2"
+            VALUE "InternalName", "HIDIOWINC.exe"
+            VALUE "LegalCopyright", "2020(c) Delcom Products"
+            VALUE "OriginalFilename", "HIDIOWINC.exe"
+            VALUE "ProductName", "HIDIOWINC"
+            VALUE "ProductVersion", "1.0.0.2"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1252
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO
+BEGIN
+    IDD_HIDIOWINC_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 271
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 154
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (United States) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#include "res\HIDIOWINC.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"     // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

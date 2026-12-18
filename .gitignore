@@ -1,0 +1,21 @@
+# Datasheet e documenti PDF
+/Datasheets/
+**/*.pdf
+
+# Build C/C++
+**/build*/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/*.o
+**/*.obj
+**/*.exe
+
+# Ambienti e cache Python
+**/.venv*/
+**/venv/
+**/__pycache__/
+**/*.py[cod]
+
+# Configurazioni locali degli editor
+**/.idea/
+**/.vscode/

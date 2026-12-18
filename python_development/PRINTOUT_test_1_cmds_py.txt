@@ -1,0 +1,71 @@
+nicola_lombardi@localhost:~/Desktop/Central_Folder/Activities/Task_1_ButtonSwitch/Safety_Button_Delcom_Products_706601_F_SN_240893/python_development> clear
+nicola_lombardi@localhost:~/Desktop/Central_Folder/Activities/Task_1_ButtonSwitch/Safety_Button_Delcom_Products_706601_F_SN_240893/python_development> python3 test_1_cmds.py
+HIDAPI: libhidapi-libusb.so.0
+Connesso a VID=0x0FC5 PID=0xB080, seriale USB=240897
+Verranno acquisiti CMD 100 (8 byte richiesti) e CMD 104 (16 byte richiesti). I dati sono mostrati grezzi: lo script non interpreta CMD 104 né identifica un pin.
+
+Lascia il pulsante fisicamente non premuto.
+Premi INVIO per acquisire lo stato RILASCIATO...
+  Campione 1/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 2/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 3/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 4/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 5/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+
+Premi e mantieni premuto il pulsante.
+Premi INVIO per acquisire lo stato PREMUTO...
+  Campione 1/5
+    CMD 100: len=8 bytes=FE 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 2/5
+    CMD 100: len=8 bytes=FE 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 3/5
+    CMD 100: len=8 bytes=FE 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 4/5
+    CMD 100: len=8 bytes=FE 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 5/5
+    CMD 100: len=8 bytes=FE 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+
+Rilascia il pulsante.
+Premi INVIO per acquisire lo stato RILASCIATO DOPO LA PRESSIONE...
+  Campione 1/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 2/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 3/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 4/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+  Campione 5/5
+    CMD 100: len=8 bytes=FF 00 00 00 00 00 00 00
+    CMD 104: len=16 bytes=07 00 00 00 47 0C 04 19 01 AD 03 00 1E 0C E6 0B
+
+Differenze: rilasciato -> premuto
+  CMD 100 byte[0]: FF -> FE, XOR=01
+
+Differenze: premuto -> rilasciato
+  CMD 100 byte[0]: FE -> FF, XOR=01
+
+Differenze: rilasciato iniziale -> finale
+  Nessuna differenza nei byte acquisiti.
+
+Acquisizione completata.
+nicola_lombardi@localhost:~/Desktop/Central_Folder/Activities/Task_1_ButtonSwitch/Safety_Button_Delcom_Products_706601_F_SN_240893/python_development> 

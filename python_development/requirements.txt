@@ -1,0 +1,13 @@
+# Python 3.12
+
+# USB & HID communication (Windows native HID & Linux/cross-platform USB)
+hidapi>=0.14.0
+pyusb>=1.2.1
+libusb-package>=1.0.26.1
+
+
+
+# Data analysis and visualization
+numpy>=1.26.0,<3.0.0
+pandas>=2.2.0,<3.0.0
+matplotlib>=3.8.0,<4.0.0
