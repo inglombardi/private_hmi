@@ -4,7 +4,7 @@ Vediamo prima su PS:
 Windows PowerShell 5.1
 Copyright (C) Microsoft Corporation. All rights reserved.
 
-PS C:\Users\39348\PycharmProjects\AAA_Tool_development_workspace\Tool_Development\Safety_Button_Delcom_Products_706601_F_SN_240893> cmake --version
+PS C:\....\Tool_Development\Safety_Button_Delcom_Products_706601_F_SN_240893> cmake --version
 cmake : The term 'cmake' is not recognized as the name of a cmdlet, function, script file, or operable program. Check
 the spelling of the name, or if a path was included, verify that the path is correct and try again.
 At line:1 char:1
@@ -15,16 +15,15 @@ At line:1 char:1
 
 Andiamo su Linux tramite Windows (WSL middleware per Ubuntu 22)
 
-PS C:\Users\39348\PycharmProjects\AAA_Tool_development_workspace\Tool_Development\Safety_Button_Delcom_Products_706601_F_SN_240893> wsl
+PS C:\....\Tool_Development\Safety_Button_Delcom_Products_706601_F_SN_240893> wsl
 
-nicola@C4BDV0CD-DottLomb:/mnt/c/Users/39348/PycharmProjects/AAA_Tool_development_workspace/Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$ command -v g++ make
+nicola@C4BDV0CD-DottLomb:/mnt/c/..../...../..../...../Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$ command -v g++ make
 /usr/bin/g++
 /usr/bin/make
 
 Usiamo il target_test per il button:
 
-
-nicola@C4BDV0CD-DottLomb:/mnt/c/Users/39348/PycharmProjects/AAA_Tool_development_workspace/Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$ cd cpp_development/target_test
+nicola@C4BDV0CD-DottLomb:/mnt/c/..../...../..../...../Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$cd cpp_development/target_test
 make logic-test
 mkdir -p "build"
 g++ -I../delcom_safety_button/include -O2 -Wall -Wextra -Wpedantic -std=c++17 ../delcom_safety_button/src/driver.cpp \
@@ -32,13 +31,12 @@ g++ -I../delcom_safety_button/include -O2 -Wall -Wextra -Wpedantic -std=c++17 ..
 build/driver_logic_test
 
 
-
-nicola@C4BDV0CD-DottLomb:/mnt/c/Users/39348/PycharmProjects/AAA_Tool_development_workspace/Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893/cpp_development/target_test$ lsusb -d 0fc5:b080
+nicola@C4BDV0CD-DottLomb:/mnt/c/..../...../..../...../Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$ lsusb -d 0fc5:b080
 ls -l /dev/hidraw*
 Command 'lsusb' not found, but can be installed with:
 sudo apt install usbutils
 ls: cannot access '/dev/hidraw*': No such file or directory
-nicola@C4BDV0CD-DottLomb:/mnt/c/Users/39348/PycharmProjects/AAA_Tool_development_workspace/Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893/cpp_development/target_test$ cat /etc/os-release
+nicola@C4BDV0CD-DottLomb:/mnt/c/..../...../..../...../Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893$ cat /etc/os-release
 PRETTY_NAME="Ubuntu 24.04.1 LTS"
 NAME="Ubuntu"
 VERSION_ID="24.04"
@@ -52,4 +50,3 @@ BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
 PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
 UBUNTU_CODENAME=noble
 LOGO=ubuntu-logo
-nicola@C4BDV0CD-DottLomb:/mnt/c/Users/39348/PycharmProjects/AAA_Tool_development_workspace/Tool_Development/Safety_Button_Delcom_Products_706601_F_SN_240893/cpp_development/target_test$
